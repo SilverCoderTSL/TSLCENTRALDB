@@ -3,7 +3,7 @@
     "nation_id": "union_of_silver_states_union",
     "nation_canonical_name": "union_of_silver_states_union",
     "dispatch_id": "2808233",
-    "last_updated": "2026-11-23T11:27:52.186Z",
+    "last_updated": "2026-11-30T12:34:18.929Z",
     "stats": {
       "nation": "Test Nation",
       "capital": "Bleh",
@@ -34,7 +34,7 @@
     "nation_id": "the_ypres_front",
     "nation_canonical_name": "the_ypres_front",
     "dispatch_id": "2810109",
-    "last_updated": "2026-11-23T11:27:53.693Z",
+    "last_updated": "2026-11-30T12:34:20.543Z",
     "stats": {
       "nation": "The Ypres Front",
       "capital": "Ypres",
@@ -65,7 +65,7 @@
     "nation_id": "kyrek",
     "nation_canonical_name": "kyrek",
     "dispatch_id": "2815056",
-    "last_updated": "2026-11-23T11:27:56.796Z",
+    "last_updated": "2026-11-30T12:34:23.601Z",
     "stats": {
       "nation": "Empire of Kyrek",
       "capital": "Odeka",
@@ -96,7 +96,7 @@
     "nation_id": "the_dragon_empire_of_united_states",
     "nation_canonical_name": "the_dragon_empire_of_united_states",
     "dispatch_id": "2811042",
-    "last_updated": "2026-11-23T11:27:59.053Z",
+    "last_updated": "2026-11-30T12:34:26.379Z",
     "stats": {
       "nation": "The Dragon Empire of United States",
       "capital": "Deyp Hayven",
@@ -127,7 +127,7 @@
     "nation_id": "jwlismon_ii",
     "nation_canonical_name": "jwlismon_ii",
     "dispatch_id": "2813949",
-    "last_updated": "2026-11-23T11:28:02.983Z",
+    "last_updated": "2026-11-30T12:34:30.410Z",
     "stats": {
       "nation": "Jwlismon II",
       "capital": "Maes",
@@ -158,7 +158,7 @@
     "nation_id": "avstraliys",
     "nation_canonical_name": "avstraliys",
     "dispatch_id": "2811732",
-    "last_updated": "2026-11-23T11:28:05.227Z",
+    "last_updated": "2026-11-30T12:34:32.775Z",
     "stats": {
       "nation": "Avstraliys",
       "capital": "Basdrien",
@@ -189,7 +189,7 @@
     "nation_id": "silver_republicz",
     "nation_canonical_name": "silver_republicz",
     "dispatch_id": "2812072",
-    "last_updated": "2026-11-23T11:28:06.728Z",
+    "last_updated": "2026-11-30T12:34:34.304Z",
     "stats": {
       "nation": "Federation of Silver Republics",
       "capital": "Silberstadt",
